@@ -1,3 +1,7 @@
+## Walkthrough Video
+
+[Watch the run-through here](https://drive.google.com/file/d/1lYv1JlJ70jamFHDxJq4RHjUwNpyaipMw/view?usp=sharing)
+
 # Automated Project Bootstrapping — Student Attendance Tracker
 
 A **Project Factory**: a single shell script (`setup_project.sh`) that deploys a
